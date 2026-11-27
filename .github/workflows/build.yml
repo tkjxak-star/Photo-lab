@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - run: |
-          unzip -q FotoUtuh-Android-Project.zip -d proj
+          unzip -q "FotoUtuh-Android-Project (1).zip" -d proj
           cd proj
           chmod +x gradlew
           ./gradlew assembleDebug
